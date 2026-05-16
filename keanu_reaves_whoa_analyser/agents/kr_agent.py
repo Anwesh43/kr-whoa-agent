@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 agent = Agent(
-    model = "openai:5.1",
+    model = "openai:gpt-5.1",
     tools = [getWhoasByCharacters, getWhoasInMovies, getWhoasInYears, getWhoasUnderDirectors, combineVideosWithAudio],
     system_prompt = SYSTEM_PROMPT
 )

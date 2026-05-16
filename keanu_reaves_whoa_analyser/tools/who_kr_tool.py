@@ -9,17 +9,17 @@ def getWhoasUnderDirectors():
     print("Calling getWhoasUnderDirectors tool")
     return krWhoaService.getWhoasUnderDirectos()
     
-def getWhoasInMovies(self):
+def getWhoasInMovies():
     print("Calling getWhoasInMovies tool")
-    return self._orderByKeyWhoas("movie")
+    return krWhoaService.getWhoasInMovies()
 
-def getWhoasInYears(self):
+def getWhoasInYears():
     print("Calling getWhoasInYears tool")
-    return self._orderByKeyWhoas("year")
+    return krWhoaService.getWhoasInYears()
 
-def getWhoasByCharacters(self):
+def getWhoasByCharacters():
     print("Calling getWhoasByCharacters tool")
-    return self._orderByKeyWhoas("character")
+    return krWhoaService.getWhoasByCharacters()
 
 def combineVideosWithAudio(parts : List[VideoAudioPart]):
     print("Calling combineVideosWithAudio tool")

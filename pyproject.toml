@@ -8,6 +8,7 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = "^3.13"
 pydantic-ai = "^1.97.0"
+moviepy = "^2.2.1"
 
 
 [build-system]

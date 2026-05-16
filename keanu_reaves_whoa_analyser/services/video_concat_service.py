@@ -28,8 +28,10 @@ class VideoConcatService:
             except Exception as e:
                 print("Error fetching and saving video", e)
         finalVideoClip = concatenate_videoclips(videoClips)
-        finalVideoClip.write_videofile(f"result_{datetime.now()}.mp4", fps=24, codec = 'libx264', audio_codec = 'aac')
+        fileName = f"result_{datetime.now()}.mp4"
+        finalVideoClip.write_videofile(fileName, fps=24, codec = 'libx264', audio_codec = 'aac')
         return {
-            "status": "success"
+            "status": "success",
+            "fileNameToSeeInLocal": fileName, 
         }
     

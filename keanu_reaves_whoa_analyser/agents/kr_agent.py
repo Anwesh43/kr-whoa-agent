@@ -1,6 +1,10 @@
 from pydantic_ai import Agent 
 from tools.who_kr_tool import getWhoasByCharacters, getWhoasInMovies, getWhoasInYears, getWhoasUnderDirectors, combineVideosWithAudio
 from prompts.kr_whoa_prompt import SYSTEM_PROMPT
+from dotenv import load_dotenv
+
+load_dotenv()
+
 agent = Agent(
     model = "openai:5.1",
     tools = [getWhoasByCharacters, getWhoasInMovies, getWhoasInYears, getWhoasUnderDirectors, combineVideosWithAudio],

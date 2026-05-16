@@ -1,5 +1,6 @@
 import time 
 from services.kr_whoa_service import KRWhoaService
+import json 
 
 krwhoaService = KRWhoaService()
 
@@ -12,4 +13,7 @@ if __name__ == "__main__":
     time.sleep(1)
     print(krwhoaService.getWhoasByCharacters())
     time.sleep(1)
-    print(krwhoaService.getWhoasUnderDirectos())
+    data = krwhoaService.getWhoasUnderDirectos()
+    with open("directors.json", "w") as f:
+        f.write(json.dumps(data))
+    

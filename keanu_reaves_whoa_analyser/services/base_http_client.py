@@ -8,3 +8,9 @@ class BaseHTTPClient:
         response = requests.get(f"{self.baseURL}/{endpoint}")
         response.raise_for_status()
         return response.json()
+
+    @staticmethod
+    def downloadMediaURL(url : str):
+        response = requests.get(url)
+        response.raise_for_status()
+        return response.content 
